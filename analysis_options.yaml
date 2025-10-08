@@ -1,0 +1,20 @@
+# Root analysis options for the workspace
+# This file exists so package-level analysis_options.yaml files that
+# include "../analysis_options.yaml" can resolve to something.
+# We include the recommended Flutter lints as a sensible default.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - "**/build/**"
+    - "**/.dart_tool/**"
+    - "**/out/**"
+
+linter:
+  rules:
+    # Allow print while developing; remove if you want stricter rules.
+    avoid_print: false
+
+# You can add common rules/overrides here for all packages in the repo.
+# If you prefer each package to manage its own lints, remove this file and
+# update each package's analysis_options.yaml to include a different base.
